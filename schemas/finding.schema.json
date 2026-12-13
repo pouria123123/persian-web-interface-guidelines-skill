@@ -1,0 +1,303 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PWIG audit finding",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "pattern": "^(?:PWIG-[A-Z0-9]+-[0-9]{3}|VWG-(?:COMMAND|README|AGENTS)-L[0-9]{3})$"
+    },
+    "catalog_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+    },
+    "status": {
+      "enum": [
+        "fail",
+        "pass",
+        "not-applicable",
+        "not-tested",
+        "needs-review"
+      ]
+    },
+    "level": {
+      "enum": [
+        "mandatory",
+        "recommendation",
+        "preference"
+      ]
+    },
+    "basis": {
+      "enum": [
+        "standard",
+        "project-policy",
+        "guidance",
+        "editorial"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "info",
+        "none"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "enum": [
+            "source",
+            "browser",
+            "manual",
+            "supplied",
+            "none"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "file": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "line": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "required": [
+                "file",
+                "line"
+              ]
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              },
+              "required": [
+                "url"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "method",
+        "description",
+        "location"
+      ]
+    },
+    "recommendation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "preference_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "profile_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selected_value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "enum": [
+            "explicit",
+            "negotiated",
+            "default"
+          ]
+        }
+      },
+      "required": [
+        "profile_key",
+        "selected_value",
+        "source"
+      ]
+    }
+  },
+  "required": [
+    "rule_id",
+    "catalog_version",
+    "status",
+    "level",
+    "basis",
+    "severity",
+    "confidence",
+    "scope",
+    "summary",
+    "evidence",
+    "recommendation",
+    "assumptions"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "fail"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "properties": {
+              "method": {
+                "not": {
+                  "const": "none"
+                }
+              }
+            }
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium"
+            ]
+          },
+          "severity": {
+            "not": {
+              "const": "none"
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "not-tested"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "confidence": {
+            "const": "unknown"
+          },
+          "severity": {
+            "const": "none"
+          },
+          "evidence": {
+            "properties": {
+              "method": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "pass",
+              "not-applicable"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "severity": {
+            "const": "none"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "pass"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "properties": {
+              "method": {
+                "not": {
+                  "const": "none"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "level": {
+            "const": "preference"
+          },
+          "status": {
+            "const": "fail"
+          }
+        },
+        "required": [
+          "level",
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "preference_context"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2511 @@
+{
+  "schema_version": "1.0",
+  "catalog_version": "0.3.0-dev",
+  "status": "local-development",
+  "sources": {
+    "WCAG22": {
+      "title": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+      "version": "W3C Recommendation, 2024-12-12",
+      "maturity": "Recommendation",
+      "reviewed_on": "2026-12-12"
+    },
+    "HTML": {
+      "title": "WHATWG HTML: language and direction",
+      "url": "https://html.spec.whatwg.org/multipage/dom.html",
+      "version": "Living Standard reviewed 2026-12-12",
+      "maturity": "Living Standard",
+      "reviewed_on": "2026-12-12"
+    },
+    "HTML-LINK": {
+      "title": "WHATWG HTML: the a element",
+      "url": "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element",
+      "version": "Living Standard reviewed 2026-12-12",
+      "maturity": "Living Standard",
+      "reviewed_on": "2026-12-12"
+    },
+    "BIDI": {
+      "title": "W3C: structural RTL markup",
+      "url": "https://www.w3.org/International/questions/qa-html-dir",
+      "version": "Reviewed 2026-12-12",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-12"
+    },
+    "INLINE": {
+      "title": "W3C: inline bidi markup",
+      "url": "https://www.w3.org/International/articles/inline-bidi-markup/",
+      "version": "Reviewed 2026-12-12",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-12"
+    },
+    "ALREQ": {
+      "title": "Arabic & Persian Layout Requirements",
+      "url": "https://www.w3.org/TR/2025/DNOTE-alreq-20251002/",
+      "version": "2025-10-02",
+      "maturity": "Group Draft Note; work in progress",
+      "reviewed_on": "2026-12-12"
+    },
+    "NORM": {
+      "title": "Unicode Normalization Forms, UAX #15",
+      "url": "https://www.unicode.org/reports/tr15/tr15-58.html",
+      "version": "Unicode 18.0.0, revision 58",
+      "maturity": "Unicode Standard Annex",
+      "reviewed_on": "2026-12-12"
+    },
+    "APG": {
+      "title": "ARIA APG keyboard interface",
+      "url": "https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/",
+      "version": "Reviewed 2026-12-12",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-12"
+    },
+    "VERCEL": {
+      "title": "Vercel Web Interface Guidelines",
+      "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/README.md",
+      "version": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "maturity": "Product guidelines; brand preferences labelled",
+      "reviewed_on": "2026-12-13"
+    },
+    "CLDR-FA": {
+      "title": "CLDR Persian locale data",
+      "url": "https://github.com/unicode-org/cldr/blob/release-49/common/main/fa.xml",
+      "version": "CLDR release-49",
+      "maturity": "Descriptive locale data; not a mandatory style guide",
+      "reviewed_on": "2026-12-13"
+    },
+    "MESSAGES": {
+      "title": "W3C Working with Composite Messages",
+      "url": "https://www.w3.org/International/articles/composite-messages/",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-13"
+    },
+    "DIALOG": {
+      "title": "ARIA APG modal dialog pattern",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-13"
+    },
+    "CONTROLS": {
+      "title": "W3C Unicode controls for bidi text",
+      "url": "https://www.w3.org/International/questions/qa-bidi-unicode-controls",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-13"
+    },
+    "LOGICAL": {
+      "title": "CSS Logical Properties and Values Level 1",
+      "url": "https://www.w3.org/TR/2025/WD-css-logical-1-20251204/",
+      "version": "2025-12-04",
+      "maturity": "Working Draft; property model, not required styling policy",
+      "reviewed_on": "2026-12-13"
+    },
+    "SEGMENT": {
+      "title": "Unicode UAX #29 Text Segmentation",
+      "url": "https://www.unicode.org/reports/tr29/tr29-49.html",
+      "version": "Unicode 18.0.0, revision 49",
+      "maturity": "Unicode Standard Annex; default boundaries can be tailored",
+      "reviewed_on": "2026-12-13"
+    },
+    "CSS-TEXT": {
+      "title": "CSS Text Level 3",
+      "url": "https://www.w3.org/TR/2026/CRD-css-text-3-20260814/",
+      "version": "2026-08-14",
+      "maturity": "Candidate Recommendation Draft",
+      "reviewed_on": "2026-12-13"
+    },
+    "CSS-FONTS": {
+      "title": "CSS Fonts Level 4",
+      "url": "https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/",
+      "version": "2026-12-03",
+      "maturity": "Working Draft",
+      "reviewed_on": "2026-12-13"
+    },
+    "INPUT": {
+      "title": "WHATWG HTML input states and localization",
+      "url": "https://html.spec.whatwg.org/multipage/input.html",
+      "version": "Living Standard reviewed 2026-12-13",
+      "maturity": "Living Standard",
+      "reviewed_on": "2026-12-13"
+    },
+    "UIEVENTS": {
+      "title": "UI Events: InputEvent and composition",
+      "url": "https://www.w3.org/TR/uievents/#interface-inputevent",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Working Draft; event definitions",
+      "reviewed_on": "2026-12-13"
+    },
+    "INPUT-EVENTS": {
+      "title": "Input Events Level 2",
+      "url": "https://www.w3.org/TR/2026/WD-input-events-2-20261120/",
+      "version": "2026-11-20",
+      "maturity": "Working Draft",
+      "reviewed_on": "2026-12-13"
+    },
+    "NAMES": {
+      "title": "W3C Personal names around the world",
+      "url": "https://www.w3.org/International/questions/qa-personal-names",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-13"
+    },
+    "DIGITS": {
+      "title": "Unicode Arabic code chart",
+      "url": "https://www.unicode.org/Public/18.0.0/charts/PDF/U0600.pdf",
+      "version": "Unicode 18.0.0",
+      "maturity": "Unicode character chart",
+      "reviewed_on": "2026-12-13"
+    },
+    "ECMA402": {
+      "title": "ECMA-402 Internationalization API",
+      "url": "https://tc39.es/ecma402/",
+      "version": "Editor draft reviewed 2026-12-13",
+      "maturity": "Editor draft; runtime locale data may differ",
+      "reviewed_on": "2026-12-13"
+    },
+    "NEGOTIATION": {
+      "title": "W3C Accept-Language used for locale setting",
+      "url": "https://www.w3.org/International/questions/qa-accept-lang-locales",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-13"
+    },
+    "SWITCH": {
+      "title": "W3C navigation to localized content",
+      "url": "https://www.w3.org/International/questions/qa-navigation-select",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative guidance",
+      "reviewed_on": "2026-12-13"
+    },
+    "CLDR-NUM": {
+      "title": "UTS #35 Numbers",
+      "url": "https://www.unicode.org/reports/tr35/tr35-79/tr35-numbers.html",
+      "version": "CLDR 49, revision 79, 2026-10-21",
+      "maturity": "Unicode Technical Standard; locale data is descriptive",
+      "reviewed_on": "2026-12-13"
+    },
+    "CLDR-DATE": {
+      "title": "UTS #35 Dates",
+      "url": "https://www.unicode.org/reports/tr35/tr35-79/tr35-dates.html",
+      "version": "CLDR 49, revision 79, 2026-10-21",
+      "maturity": "Unicode Technical Standard; not a legal calendar mandate",
+      "reviewed_on": "2026-12-13"
+    },
+    "TZDB": {
+      "title": "IANA Time Zone Database",
+      "url": "https://www.iana.org/time-zones",
+      "version": "2026f announced 2026-10-27; reviewed 2026-12-13",
+      "maturity": "Maintained database; deployments may ship different revisions",
+      "reviewed_on": "2026-12-13"
+    },
+    "DATEPICKER": {
+      "title": "APG date picker dialog example",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/",
+      "version": "Reviewed 2026-12-13",
+      "maturity": "Informative example; requires environment testing",
+      "reviewed_on": "2026-12-13"
+    }
+  },
+  "rules": [
+    {
+      "id": "PWIG-LANG-001",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "universal",
+      "title": "Declare the document language",
+      "requirement": "Make the page’s default human language programmatically determinable; in HTML use an accurate document lang value.",
+      "rationale": "Assistive technology needs the language independently of writing direction.",
+      "level": "mandatory",
+      "basis": "standard",
+      "standard": {
+        "name": "WCAG",
+        "version": "2.2",
+        "criterion": "3.1.1",
+        "conformance_level": "A",
+        "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/#language-of-page"
+      },
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Web pages within a WCAG 2.2 A/AA audit."
+      ],
+      "exceptions": [
+        "An embedded fragment inherits its host document language; do not require a separate html element in each component."
+      ],
+      "sources": [
+        {
+          "key": "WCAG22",
+          "section": "3.1.1 Language of Page",
+          "relationship": "normative"
+        },
+        {
+          "key": "HTML",
+          "section": "The lang and xml:lang attributes",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [
+        "PWIG-I18N-006"
+      ],
+      "upstream": [],
+      "profile_keys": [
+        "language"
+      ],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Identify the predominant human language.",
+          "Inspect the document’s effective language; check host context for fragments."
+        ],
+        "limitations": [
+          "A regex cannot determine the actual language of prose.",
+          "Language-tag syntax checks do not verify the IANA registry or AT pronunciation."
+        ]
+      },
+      "impact": "An incorrect default language can cause incorrect pronunciation.",
+      "examples": {
+        "correct": "PWIG-LANG-001-correct",
+        "incorrect": "PWIG-LANG-001-incorrect",
+        "valid-exception": "PWIG-LANG-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-LANG-002",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "universal",
+      "title": "Identify qualifying language changes",
+      "requirement": "Make the human language of qualifying passages or phrases programmatically determinable when it differs from surrounding text.",
+      "rationale": "Language changes and direction changes are independent.",
+      "level": "mandatory",
+      "basis": "standard",
+      "standard": {
+        "name": "WCAG",
+        "version": "2.2",
+        "criterion": "3.1.2",
+        "conformance_level": "AA",
+        "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/#language-of-parts"
+      },
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Multilingual passages or phrases within WCAG 2.2 AA scope."
+      ],
+      "exceptions": [
+        "Proper names, technical terms, indeterminate-language words and vernacular words/phrases have the exceptions in SC 3.1.2."
+      ],
+      "sources": [
+        {
+          "key": "WCAG22",
+          "section": "3.1.2 Language of Parts",
+          "relationship": "normative"
+        },
+        {
+          "key": "HTML",
+          "section": "The lang and xml:lang attributes",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [
+        "PWIG-I18N-006"
+      ],
+      "upstream": [],
+      "profile_keys": [
+        "language"
+      ],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Review actual prose and its effective language.",
+          "Mark qualifying changes with lang; preserve the criterion’s exceptions."
+        ],
+        "limitations": [
+          "Do not guess language solely from script or require lang for every Latin token."
+        ]
+      },
+      "impact": "Unmarked language changes can be spoken with the wrong pronunciation.",
+      "examples": {
+        "correct": "PWIG-LANG-002-correct",
+        "incorrect": "PWIG-LANG-002-incorrect",
+        "valid-exception": "PWIG-LANG-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-001",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "rtl-bidi",
+      "title": "Declare the intended base direction",
+      "requirement": "For an RTL document, set dir=\"rtl\" on html; use scoped direction changes where content requires them, independently of lang.",
+      "rationale": "Right alignment alone does not establish bidi base direction.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "HTML documents or structural regions whose intended base direction is known."
+      ],
+      "exceptions": [
+        "An LTR document containing a Persian region can keep html dir=\"ltr\" and scope dir=\"rtl\" to that region.",
+        "Fragments can inherit the correct base direction from their host."
+      ],
+      "sources": [
+        {
+          "key": "HTML",
+          "section": "The dir attribute",
+          "relationship": "informative"
+        },
+        {
+          "key": "BIDI",
+          "section": "Setting direction at the document level",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "direction",
+        "language"
+      ],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Inspect the effective dir and actual content contract.",
+          "Check both RTL and LTR pages; do not infer region or calendar from direction."
+        ],
+        "limitations": [
+          "A missing explicit dir on an LTR default document is not automatically a failure."
+        ]
+      },
+      "impact": "Wrong direction can reorder punctuation and change structural layout.",
+      "examples": {
+        "correct": "PWIG-BIDI-001-correct",
+        "incorrect": "PWIG-BIDI-001-incorrect",
+        "valid-exception": "PWIG-BIDI-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-002",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "rtl-bidi",
+      "title": "Isolate inserted mixed-direction text",
+      "requirement": "Isolate inserted inline text when its direction can interact with surrounding content; use known-direction markup or bdi/dir=auto as appropriate.",
+      "rationale": "Neutral punctuation and adjacent numbers can otherwise become associated with the wrong run.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Inserted opposite-direction or unknown-direction phrases in mixed inline text."
+      ],
+      "exceptions": [
+        "An existing equivalent isolation mechanism is valid; bdi is not the only technique.",
+        "Do not add isolation to every same-direction literal mechanically."
+      ],
+      "sources": [
+        {
+          "key": "INLINE",
+          "section": "Quick answer; handling inserted text",
+          "relationship": "informative"
+        },
+        {
+          "key": "HTML",
+          "section": "The dir attribute and bidi semantics",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "direction"
+      ],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Review boundaries with Latin, Persian, punctuation-first and numeric-only values.",
+          "Check selection/copy and surrounding punctuation in a browser."
+        ],
+        "limitations": [
+          "dir=auto uses content heuristics and may need a known-direction contract.",
+          "Source review alone cannot prove the rendered punctuation is correct."
+        ]
+      },
+      "impact": "Mixed values and punctuation can become visually ambiguous.",
+      "examples": {
+        "correct": "PWIG-BIDI-002-correct",
+        "incorrect": "PWIG-BIDI-002-incorrect",
+        "valid-exception": "PWIG-BIDI-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-006",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "rtl-bidi",
+      "title": "Use logical layout for flow-relative meaning",
+      "requirement": "Use logical CSS properties or equivalent direction-aware layout when an offset or alignment follows inline/block flow.",
+      "rationale": "One component can adapt to RTL and LTR without a fixed physical-side assumption.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Direction-dependent spacing/alignment in components used across RTL and LTR."
+      ],
+      "exceptions": [
+        "Physical geometry such as a map coordinate, a resize handle or safe-area inset may deliberately remain physical.",
+        "Equivalent existing RTL/LTR variants are valid; no mandatory refactor for property spelling alone."
+      ],
+      "sources": [
+        {
+          "key": "BIDI",
+          "section": "Quick answer; logical properties",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "direction"
+      ],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Determine whether the side is semantic flow or physical geometry.",
+          "Render the relevant component in RTL and LTR."
+        ],
+        "limitations": [
+          "Physical left/right tokens alone do not prove a defect."
+        ]
+      },
+      "impact": "A fixed side can produce misplaced spacing or controls after language switching.",
+      "examples": {
+        "correct": "PWIG-BIDI-006-correct",
+        "incorrect": "PWIG-BIDI-006-incorrect",
+        "valid-exception": "PWIG-BIDI-006-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TEXT-002",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "persian-text",
+      "title": "Preserve meaningful half-spaces",
+      "requirement": "Preserve meaningful U+200C ZERO WIDTH NON-JOINER through ordinary editing, storage and copy unless the user or a specific field contract deliberately changes it.",
+      "rationale": "ZWNJ controls joining; it is not a normal space, NBSP, ZWSP or WORD JOINER. This rule does not mandate a spelling convention.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Text containing meaningful joining controls in a data-preserving workflow."
+      ],
+      "exceptions": [
+        "A user-requested edit can deliberately remove a half-space.",
+        "A separate derived search key can ignore selected distinctions without replacing the original text."
+      ],
+      "sources": [
+        {
+          "key": "ALREQ",
+          "section": "4.3.4.1 Disjoining Enforcement; joining controls",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Round-trip می\\u200Cروم through the relevant field/storage/copy path.",
+          "Compare code points and distinguish original storage from derived indexes."
+        ],
+        "limitations": [
+          "Code-point presence does not establish correct orthography.",
+          "Real editing, copy and font shaping need browser/platform tests."
+        ]
+      },
+      "impact": "Removing joining controls can change text shape and spelling.",
+      "examples": {
+        "correct": "PWIG-TEXT-002-correct",
+        "incorrect": "PWIG-TEXT-002-incorrect",
+        "valid-exception": "PWIG-TEXT-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TEXT-003",
+      "status": "implemented",
+      "since": "0.1.0-dev",
+      "topic": "persian-text",
+      "title": "Separate normalization from language folding",
+      "requirement": "Apply normalization only at a documented field boundary; keep original user data and technical identifiers intact unless their contract permits change, and do not call Persian letter folding NFC.",
+      "rationale": "Canonical Unicode equivalence does not map every Arabic/Persian look-alike, and changing credentials or signed values may change their identity.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Normalization, cleanup and search-folding pipelines for text or technical identifiers."
+      ],
+      "exceptions": [
+        "A documented prose-field NFC contract may normalize while retaining the original as required.",
+        "A separate derived search key may apply explicit language-specific folding."
+      ],
+      "sources": [
+        {
+          "key": "NORM",
+          "section": "1.1 Canonical and Compatibility Equivalence; 1.2 Normalization Forms",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "source-assisted",
+        "steps": [
+          "Identify the field’s immutable/normalizable contract before transforming.",
+          "Verify NFC retains ي/ك and U+200C; test any additional folding separately."
+        ],
+        "limitations": [
+          "A normalize call alone is not a defect if the field contract permits it.",
+          "No universal Persian orthography, password normalization or search folding policy is supplied."
+        ]
+      },
+      "impact": "Undocumented cleanup can corrupt names, credentials or technical identifiers.",
+      "examples": {
+        "correct": "PWIG-TEXT-003-correct",
+        "incorrect": "PWIG-TEXT-003-incorrect",
+        "valid-exception": "PWIG-TEXT-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-COPYX-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3a",
+      "topic": "ux-writing",
+      "title": "Choose a documented Persian editorial profile",
+      "requirement": "Choose natural Persian register, punctuation and half-space spelling conventions for authored UI copy; treat them as explicit editorial choices and preserve literal/user content.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "preference",
+      "basis": "editorial",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Authored Persian microcopy with a declared editorial profile."
+      ],
+      "exceptions": [
+        "A profile may choose a different natural register or spelling convention.",
+        "No verified Persian orthography manual is adopted as a universal requirement.",
+        "User text, names, quotations and code keep their original identity."
+      ],
+      "sources": [
+        {
+          "key": "ALREQ",
+          "section": "4.3.4 Joining Control: U+200C mechanics, not spelling policy",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Vercel-specific Copywriting",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "editorial"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Identify the selected register, punctuation and spelling profile; review Persian action/help text with a native editor and compare original user/quoted text before and after.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "A missing profile requires a choice or needs-review, not an automatic failure.",
+          "Naturalness and orthography need native editorial judgment; ALREQ does not mandate every spelling."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-COPYX-001-correct",
+        "incorrect": "PWIG-COPYX-001-incorrect",
+        "valid-exception": "PWIG-COPYX-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-COPY-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3a",
+      "topic": "ux-writing",
+      "title": "Keep capitalization conventions language-specific",
+      "requirement": "Do not transplant English Title Case into Persian; choose heading/button style per language and preserve literal Latin capitalization.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "preference",
+      "basis": "editorial",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Configured multilingual heading/button editorial styles."
+      ],
+      "exceptions": [
+        "English Title Case can be a valid English profile choice.",
+        "Brand and technical capitalization can remain within Persian; CSS text-transform with no harmful effect is not itself a defect."
+      ],
+      "sources": [
+        {
+          "key": "VERCEL",
+          "section": "Vercel-specific Copywriting: Title Case",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [
+        "VWG-COMMAND-L145",
+        "VWG-README-L152"
+      ],
+      "profile_keys": [
+        "editorial"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare Persian and English heading choices separately; inspect mixed brands and code to ensure literal capitalization survives.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-COPY-002-correct",
+        "incorrect": "PWIG-COPY-002-incorrect",
+        "valid-exception": "PWIG-COPY-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-COPY-004",
+      "status": "implemented",
+      "since": "0.2.0-dev.3a",
+      "topic": "ux-writing",
+      "title": "Use natural Persian conjunctions",
+      "requirement": "Use natural Persian conjunctions such as و in authored Persian prose when that is the selected style; do not mechanically substitute English ampersand conventions.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "preference",
+      "basis": "editorial",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Authored Persian labels under an explicit conjunction style."
+      ],
+      "exceptions": [
+        "Ampersands in brands, code, literal quotations or a deliberate graphic treatment can remain.",
+        "No universal ban on the & glyph is introduced."
+      ],
+      "sources": [
+        {
+          "key": "VERCEL",
+          "section": "Vercel-specific Copywriting: prefer &",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [
+        "VWG-COMMAND-L150",
+        "VWG-README-L154"
+      ],
+      "profile_keys": [
+        "editorial"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Review authored conjunctions against the selected profile; exclude brands, quoted literals and deliberate graphics from automatic substitutions.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-COPY-004-correct",
+        "incorrect": "PWIG-COPY-004-incorrect",
+        "valid-exception": "PWIG-COPY-004-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-CONTENT-006",
+      "status": "implemented",
+      "since": "0.2.0-dev.3a",
+      "topic": "ux-writing",
+      "title": "Use the chosen Persian quotation style",
+      "requirement": "Apply the selected quotation delimiters to authored Persian prose; CLDR fa offers «…» and nested ‹…› as locale data, not a mandatory standard for all text.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "preference",
+      "basis": "editorial",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Authored quoted prose with an explicit editorial delimiter choice."
+      ],
+      "exceptions": [
+        "Preserve literal source quotations and code syntax.",
+        "Other reviewed editorial styles are configurable; an unset choice is not a failure."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-FA",
+          "section": "delimiters: quotationStart, quotationEnd and alternateQuotationStart/End",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [
+        "VWG-AGENTS-L097",
+        "VWG-COMMAND-L065",
+        "VWG-README-L069"
+      ],
+      "profile_keys": [
+        "editorial"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Check authored and nested quote delimiters against the selected profile; verify code, exact quotations and user data remain unchanged.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-CONTENT-006-correct",
+        "incorrect": "PWIG-CONTENT-006-incorrect",
+        "valid-exception": "PWIG-CONTENT-006-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-I18N-004",
+      "status": "implemented",
+      "since": "0.2.0-dev.3a",
+      "topic": "ux-writing",
+      "title": "Translate complete messages",
+      "requirement": "Make complete messages localizable with named placeholders and locale-aware grammatical variants where needed, instead of assembling sentences from English-ordered translated fragments.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Localized dynamic sentences and reusable UI messages."
+      ],
+      "exceptions": [
+        "A well-designed independent label/value presentation need not become one sentence.",
+        "Literal identifiers and values are data, not translated grammar."
+      ],
+      "sources": [
+        {
+          "key": "MESSAGES",
+          "section": "Composite Messages; what works and what does not",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "language",
+        "editorial"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Review each complete translated message with dynamic values and plural variants; verify the sentence is not assembled from English-ordered fragments.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "A template name alone does not prove correct pluralization, escaping or bidi behavior.",
+          "Plural/list/number API details and locale negotiation remain for Stage 3E."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-I18N-004-correct",
+        "incorrect": "PWIG-I18N-004-incorrect",
+        "valid-exception": "PWIG-I18N-004-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-003",
+      "status": "implemented",
+      "since": "0.2.0-dev.3b",
+      "topic": "rtl-bidi",
+      "title": "Isolate technical runs without rewriting them",
+      "requirement": "Keep URLs, code, identifiers and technical punctuation in logical order; isolate runs with an appropriate base direction inside Persian text.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Mixed prose and technical content."
+      ],
+      "exceptions": [
+        "Not every Latin word needs extra markup if the outcome is already correct.",
+        "A mixed-direction quoted technical string may need nested direction rather than blanket LTR."
+      ],
+      "sources": [
+        {
+          "key": "INLINE",
+          "section": "Opposite-direction phrases; tight wrapping",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Render a path, URL, parentheses, version and adjacent count inside Persian prose; compare display, selection and copied logical text with the original.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-BIDI-003-correct",
+        "incorrect": "PWIG-BIDI-003-incorrect",
+        "valid-exception": "PWIG-BIDI-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-004",
+      "status": "implemented",
+      "since": "0.2.0-dev.3b",
+      "topic": "rtl-bidi",
+      "title": "Coordinate visual, reading and focus order",
+      "requirement": "Keep meaningful content in logical source order and verify reading and keyboard sequences after RTL layout changes; do not reverse source arrays merely to imitate visual direction.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "RTL/LTR layouts including responsive rearrangements."
+      ],
+      "exceptions": [
+        "Independent cards can have multiple valid orders.",
+        "CSS ordering is not automatically a failure; demonstrate harm to meaning or operation."
+      ],
+      "sources": [
+        {
+          "key": "BIDI",
+          "section": "Direction and layout",
+          "relationship": "informative"
+        },
+        {
+          "key": "APG",
+          "section": "Keyboard navigation between components",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Follow dependent steps through source/accessibility reading order and keyboard order in RTL/LTR at supported widths; distinguish independent card rearrangements.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-BIDI-004-correct",
+        "incorrect": "PWIG-BIDI-004-incorrect",
+        "valid-exception": "PWIG-BIDI-004-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-005",
+      "status": "implemented",
+      "since": "0.2.0-dev.3b",
+      "topic": "rtl-bidi",
+      "title": "Set input direction by field content",
+      "requirement": "Use suitable field direction for the expected content, such as explicit LTR for a technical identifier or auto for unknown prose; keep labels in their own language direction.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Editable fields in multilingual forms."
+      ],
+      "exceptions": [
+        "Auto uses first-strong heuristics and is not infallible.",
+        "An explicitly chosen document direction can be preferable for a mixed paragraph."
+      ],
+      "sources": [
+        {
+          "key": "HTML",
+          "section": "dir attribute; auto state",
+          "relationship": "informative"
+        },
+        {
+          "key": "BIDI",
+          "section": "Working with forms",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Enter Persian, Latin and a Persian paragraph beginning with a Latin brand; check caret, punctuation, selection and explicit direction choices.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-BIDI-005-correct",
+        "incorrect": "PWIG-BIDI-005-incorrect",
+        "valid-exception": "PWIG-BIDI-005-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-007",
+      "status": "implemented",
+      "since": "0.2.0-dev.3b",
+      "topic": "rtl-bidi",
+      "title": "Mirror by meaning, not by selector",
+      "requirement": "Adapt navigation/breadcrumb flow and directional symbols to their semantic purpose; mirror only symbols whose meaning changes with interface direction and verify the resulting action.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Navigation, breadcrumbs and directional iconography."
+      ],
+      "exceptions": [
+        "Logos, text, physical maps, clocks and media conventions can retain their orientation.",
+        "No universal list of icons or blanket transform is required."
+      ],
+      "sources": [
+        {
+          "key": "BIDI",
+          "section": "Structural direction; adaptation inferred for navigation",
+          "relationship": "informative"
+        },
+        {
+          "key": "APG",
+          "section": "Key assignment conventions",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Review breadcrumbs and forward/back actions in RTL and LTR; inspect logos, play icons, maps and physical-direction symbols individually before deciding to mirror.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-BIDI-007-correct",
+        "incorrect": "PWIG-BIDI-007-incorrect",
+        "valid-exception": "PWIG-BIDI-007-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-008",
+      "status": "implemented",
+      "since": "0.2.0-dev.3b",
+      "topic": "rtl-bidi",
+      "title": "Diagnose directional controls without destroying text",
+      "requirement": "Expose escaped code points when diagnosing unexpected directional controls; use markup for authored HTML where appropriate and preserve legitimate controls or original text through an explicit handling policy.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Bidi diagnostics and handling of imported/user text."
+      ],
+      "exceptions": [
+        "Plain-text channels may legitimately need LRI/RLI/FSI and PDI.",
+        "ZWNJ U+200C and ZWJ U+200D are joining controls, not bidi overrides; do not strip them globally."
+      ],
+      "sources": [
+        {
+          "key": "CONTROLS",
+          "section": "Isolates for plain text; nesting and spillover",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Inspect escaped controls in suspect imported values; compare stored originals, rendered boundaries and plain-text exports; confirm ZWNJ/ZWJ are not stripped.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-BIDI-008-correct",
+        "incorrect": "PWIG-BIDI-008-incorrect",
+        "valid-exception": "PWIG-BIDI-008-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-BIDI-009",
+      "status": "implemented",
+      "since": "0.2.0-dev.3b",
+      "topic": "rtl-bidi",
+      "title": "Scope component direction independently",
+      "requirement": "Use component direction deliberately for table columns, dialog contents, sidebar placement and dropdown alignment; preserve cell/header relationships and independent text direction rather than flipping an entire component visually.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Mixed-direction composite components."
+      ],
+      "exceptions": [
+        "A technical table can remain LTR within an RTL page.",
+        "Physical placement can be deliberate; flow-relative positioning is recommended where tied to reading direction."
+      ],
+      "sources": [
+        {
+          "key": "BIDI",
+          "section": "Working with tables",
+          "relationship": "informative"
+        },
+        {
+          "key": "LOGICAL",
+          "section": "Flow-relative properties",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [
+        "PWIG-BIDI-006",
+        "PWIG-BIDI-007",
+        "PWIG-CONTENT-020"
+      ],
+      "upstream": [
+        "VWG-AGENTS-L108",
+        "VWG-COMMAND-L023",
+        "VWG-COMMAND-L159",
+        "VWG-README-L083"
+      ],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Review table headers/cells, a dialog, sidebar and dropdown in RTL/LTR; check placement, text direction, clipping and keyboard operation without whole-component flipping.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-BIDI-009-correct",
+        "incorrect": "PWIG-BIDI-009-incorrect",
+        "valid-exception": "PWIG-BIDI-009-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TEXT-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3c",
+      "topic": "typography",
+      "title": "Cover the Persian repertoire without erasing other languages",
+      "requirement": "Use the intended Persian characters in authored Persian copy and test Persian-specific letters, joining controls, marks and numerals; preserve user names, quoted Arabic and technical identifiers as supplied.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Authored Persian text and representative font/content samples."
+      ],
+      "exceptions": [
+        "Persian yeh U+06CC and kaf U+06A9 differ from Arabic yeh U+064A and kaf U+0643; a mixed-language quotation is not a typo by default.",
+        "No automatic global script replacement or unverified orthography standard is adopted."
+      ],
+      "sources": [
+        {
+          "key": "ALREQ",
+          "section": "Characters; glyph shaping and positioning",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Review Persian yeh/kaf, peh/cheh/jeh/gaf, ZWNJ, marks and digits; compare user names and literal Arabic quotations to their originals.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-TEXT-001-correct",
+        "incorrect": "PWIG-TEXT-001-incorrect",
+        "valid-exception": "PWIG-TEXT-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TYPE-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3c",
+      "topic": "typography",
+      "title": "Verify shaping, font coverage and fallback",
+      "requirement": "Choose any suitable font stack that renders the required Persian and multilingual repertoire with appropriate shaping; verify fallback, combining marks, weights and missing-font states in actual target environments.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Text fonts and fallback stacks."
+      ],
+      "exceptions": [
+        "A particular font family, brand or stylistic school is not required.",
+        "Fallback from another family is valid when readable and coherent.",
+        "A CSS font declaration does not prove that the loaded binary covers the text."
+      ],
+      "sources": [
+        {
+          "key": "ALREQ",
+          "section": "4.1 Fonts; 4.2 Context-based shaping",
+          "relationship": "informative"
+        },
+        {
+          "key": "CSS-FONTS",
+          "section": "Font matching and character maps",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Render the representative repertoire at actual weights with web fonts loaded, unavailable and replaced by fallback; inspect shaping, missing glyphs and combining marks.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-TYPE-001-correct",
+        "incorrect": "PWIG-TYPE-001-incorrect",
+        "valid-exception": "PWIG-TYPE-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TYPE-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3c",
+      "topic": "typography",
+      "title": "Keep cursive shaping intact",
+      "requirement": "Avoid per-letter boxing or tracking techniques that break Persian joins; verify shaping across styled spans and use script-appropriate spacing instead of mechanically copying Latin tracking.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Arabic-script text styling, animation and highlighting."
+      ],
+      "exceptions": [
+        "Nonzero letter-spacing is not alone proof of failure; engines may suppress it for cursive joins.",
+        "Deliberate calligraphic artwork can differ from ordinary readable UI text; preserve necessary text alternatives and function."
+      ],
+      "sources": [
+        {
+          "key": "CSS-TEXT",
+          "section": "7.2.1 Cursive Scripts; 7.3 Shaping Across Element Boundaries",
+          "relationship": "informative"
+        },
+        {
+          "key": "ALREQ",
+          "section": "4 Glyph shaping and positioning",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare whole words and highlighted/animated spans for broken joins; test the target font and engine before attributing failure to a tracking declaration.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-TYPE-002-correct",
+        "incorrect": "PWIG-TYPE-002-incorrect",
+        "valid-exception": "PWIG-TYPE-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TYPE-003",
+      "status": "implemented",
+      "since": "0.2.0-dev.3c",
+      "topic": "typography",
+      "title": "Fit typography to actual script metrics",
+      "requirement": "Set readable line height and flexible text containers using representative Persian marks, mixed runs and actual font metrics; accommodate supported resizing and user overrides without prescribing one numeric default.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Body text, headings, labels and controls."
+      ],
+      "exceptions": [
+        "Persian text metrics may differ by actual font and content; this adds no new default type scale or line-height.",
+        "Keep upstream mobile input sizing and zoom guidance; this contract does not waive it."
+      ],
+      "sources": [
+        {
+          "key": "ALREQ",
+          "section": "4.1 Fonts and mixed-text proportions",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Layout and content resilience",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Inspect marks and mixed text at supported text sizes; enlarge labels and apply relevant user overrides to find clipping without assuming one line-height.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-TYPE-003-correct",
+        "incorrect": "PWIG-TYPE-003-incorrect",
+        "valid-exception": "PWIG-TYPE-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TEXT-004",
+      "status": "implemented",
+      "since": "0.2.0-dev.3c",
+      "topic": "typography",
+      "title": "Use grapheme boundaries for user-visible slicing",
+      "requirement": "For user-perceived character operations, use appropriate grapheme segmentation rather than UTF-16 indices or code-point counts; preserve the full original and distinguish display limits from storage/protocol limits.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Custom truncation, counters, deletion and selection operations."
+      ],
+      "exceptions": [
+        "A protocol may legitimately count bytes, code points or UTF-16 code units; name that unit.",
+        "Grapheme clusters do not equal Persian words or resolve all orthographic boundaries; use appropriate word rules separately.",
+        "Intl.Segmenter requires target support or an equivalent implementation."
+      ],
+      "sources": [
+        {
+          "key": "SEGMENT",
+          "section": "Grapheme cluster boundaries; tailoring",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Try base-plus-mark, emoji sequences and Persian ZWNJ words through custom slicing/deletion; verify display boundaries and separately labelled protocol byte/code-unit limits.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-TEXT-004-correct",
+        "incorrect": "PWIG-TEXT-004-incorrect",
+        "valid-exception": "PWIG-TEXT-004-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-PERF-013",
+      "status": "implemented",
+      "since": "0.2.0-dev.3c",
+      "topic": "typography",
+      "title": "Deliver multilingual fonts without losing shaping coverage",
+      "requirement": "If using web-font subsets, preserve the glyphs and shaping data required by supported scripts; align unicode-range declarations with actual coverage and review loading, fallback and multilingual transitions.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Web-font delivery and subsetting."
+      ],
+      "exceptions": [
+        "For web-font subsetting, retain Persian repertoire and shaping data; this does not remove upstream subsetting guidance.",
+        "unicode-range alone neither creates missing glyphs nor proves shaping coverage.",
+        "No particular font family or bundled font is required."
+      ],
+      "sources": [
+        {
+          "key": "CSS-FONTS",
+          "section": "unicode-range descriptor; character-map intersection",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Performance: subset fonts",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [
+        "VWG-README-L125"
+      ],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare actual font character maps/shaping tables with declared subsets; inspect loading/fallback during language changes and measure downloads on the target implementation.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-PERF-013-correct",
+        "incorrect": "PWIG-PERF-013-incorrect",
+        "valid-exception": "PWIG-PERF-013-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-NUM-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3d",
+      "topic": "forms-input",
+      "title": "Accept supported digit sets through a field contract",
+      "requirement": "For ordinary Persian-facing numeric entry, support Persian U+06F0–06F9, Arabic-Indic U+0660–0669 and Latin U+0030–0039 digits where appropriate; explicitly map accepted digits at the parsing boundary without discarding the original or changing identifiers into numbers.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Fields whose product contract accepts these digit sets."
+      ],
+      "exceptions": [
+        "A technical protocol can require an exact ASCII token; explain that contract and do not silently rewrite signatures or credentials.",
+        "Mixed sets, separators, signs and lengths require a declared acceptance policy; this rule does not supply a universal numeric parser."
+      ],
+      "sources": [
+        {
+          "key": "DIGITS",
+          "section": "Arabic-Indic and Extended Arabic-Indic digits",
+          "relationship": "informative"
+        },
+        {
+          "key": "INPUT",
+          "section": "Number state localization; nonnumeric identifiers",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "numbering_system"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Enter all three accepted digit sets through typing and paste; verify validation, significant zeroes and preserved raw values, then test an exact technical-token exception.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-NUM-002-correct",
+        "incorrect": "PWIG-NUM-002-incorrect",
+        "valid-exception": "PWIG-NUM-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-FORMX-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3d",
+      "topic": "forms-input",
+      "title": "Respect composition, selection and editing state",
+      "requirement": "Let input methods compose text without destructive intermediate normalization or validation; preserve selection/caret and reconcile committed edits, including paste and replacement, according to the field contract.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "IME/composition and scripted input transformations."
+      ],
+      "exceptions": [
+        "Non-destructive advisory feedback can appear while composing.",
+        "A single event guard is not a complete cross-browser solution; verify composition end, final input, undo and selection in supported environments."
+      ],
+      "sources": [
+        {
+          "key": "UIEVENTS",
+          "section": "InputEvent.isComposing; composition events",
+          "relationship": "informative"
+        },
+        {
+          "key": "INPUT-EVENTS",
+          "section": "Composition-related input events and cancelability",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compose, commit, undo, select and replace text with supported input methods; check final input/composition event sequences and caret preservation on real target platforms.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-FORMX-001-correct",
+        "incorrect": "PWIG-FORMX-001-incorrect",
+        "valid-exception": "PWIG-FORMX-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-FORMX-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3d",
+      "topic": "forms-input",
+      "title": "Model names, addresses and contacts for the audience",
+      "requirement": "Accept the names, address structures and contact forms needed by the supported audience without inferring Iran-only constraints from Persian language; preserve original spelling and explain real service restrictions.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Names, addresses, email and telephone fields."
+      ],
+      "exceptions": [
+        "A service may have a justified geographic scope or a backend/email transport capability limit; disclose it accurately.",
+        "Internationalized email support depends on the full delivery stack, not just changing an HTML pattern.",
+        "Structured name parts are valid when needed; do not assume everyone has a two-part name."
+      ],
+      "sources": [
+        {
+          "key": "NAMES",
+          "section": "Form design implications and name diversity",
+          "relationship": "informative"
+        },
+        {
+          "key": "INPUT",
+          "section": "Email and telephone states",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Try one-part, multi-part and non-Latin names, multiple address countries and supported contact syntax; verify real service restrictions and unchanged original data.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-FORMX-002-correct",
+        "incorrect": "PWIG-FORMX-002-incorrect",
+        "valid-exception": "PWIG-FORMX-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-FORMX-003",
+      "status": "implemented",
+      "since": "0.2.0-dev.3d",
+      "topic": "forms-input",
+      "title": "Treat OTP and telephone values as strings",
+      "requirement": "Keep OTPs and telephone values as strings with explicit accepted syntax, country context where needed and appropriate autocomplete/input hints; preserve leading zeroes and paste/autofill behavior.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Localized authentication and contact entry."
+      ],
+      "exceptions": [
+        "A telephone field may accept plus signs and extensions; numeric inputmode can omit needed keys.",
+        "A single OTP field is a simple option, not mandatory; segmented fields need equivalent paste, editing and accessible behavior.",
+        "No Iranian telephone length or prefix is inferred from fa."
+      ],
+      "sources": [
+        {
+          "key": "INPUT",
+          "section": "Text, telephone and number states; autocomplete",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Forms: OTP and input modes",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Enter and paste a leading-zero OTP and international telephone with plus/extension where supported; verify autofill, length validation and string-valued submission.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-FORMX-003-correct",
+        "incorrect": "PWIG-FORMX-003-incorrect",
+        "valid-exception": "PWIG-FORMX-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-TEXT-005",
+      "status": "implemented",
+      "since": "0.2.0-dev.3d",
+      "topic": "forms-input",
+      "title": "Separate search folding from stored identity",
+      "requirement": "Define search equivalence and sorting for the audience, using derived search keys or locale-aware comparison as appropriate; preserve display/original values and keep identity/security comparisons exact where required.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Search, filtering and sorting multilingual content."
+      ],
+      "exceptions": [
+        "Whether yeh/kaf variants, ZWNJ, marks or digit sets should fold is a product search choice, not a universal spelling mandate.",
+        "Intl.Collator behavior depends on options and locale data; verify expected matches rather than promising every variant matches."
+      ],
+      "sources": [
+        {
+          "key": "ECMA402",
+          "section": "Collator objects; usage and sensitivity",
+          "relationship": "informative"
+        },
+        {
+          "key": "NORM",
+          "section": "Normalization does not settle language-specific equivalence",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Test product-approved yeh/kaf, digit, ZWNJ and mark equivalences in search/sort; compare stored/display originals and exact identity/security comparisons.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-TEXT-005-correct",
+        "incorrect": "PWIG-TEXT-005-incorrect",
+        "valid-exception": "PWIG-TEXT-005-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-I18N-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Resolve locale choices independently",
+      "requirement": "Record language, region, direction, numbering system, calendar, currency, timezone, hour cycle and editorial choices independently with their provenance; do not infer an Iranian regional/financial profile solely from Persian.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Locale configuration and regional features."
+      ],
+      "exceptions": [
+        "A documented product default may initialize choices, provided explicit choices can be represented and limitations are clear.",
+        "Not every interface needs every setting; irrelevant unresolved choices are not failures."
+      ],
+      "sources": [
+        {
+          "key": "NEGOTIATION",
+          "section": "Language preference is insufficient for complete regional settings",
+          "relationship": "informative"
+        },
+        {
+          "key": "ECMA402",
+          "section": "Locale identification and independent formatter options",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "language",
+        "region",
+        "direction",
+        "numbering_system",
+        "calendar",
+        "currency",
+        "timezone",
+        "hour_cycle",
+        "editorial"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Set Persian language with a separately selected region, currency, calendar, digit set and timezone; verify each value/provenance remains independent.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-I18N-002-correct",
+        "incorrect": "PWIG-I18N-002-incorrect",
+        "valid-exception": "PWIG-I18N-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-CONTENT-016",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Negotiate language as a revisable starting point",
+      "requirement": "Use language preferences as an initial hint where appropriate, honor explicit user choices and offer a practical override; do not let IP location or language headers silently determine every regional setting.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Initial locale selection and persisted preferences."
+      ],
+      "exceptions": [
+        "A dedicated language URL or user-selected profile can already be explicit.",
+        "A location-specific service may need location for eligibility, separately from language."
+      ],
+      "sources": [
+        {
+          "key": "NEGOTIATION",
+          "section": "Accept-Language limitations and user override",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [
+        "VWG-COMMAND-L128",
+        "VWG-README-L079"
+      ],
+      "profile_keys": [
+        "language",
+        "region"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Test first visit, saved preference, explicit language route and conflicting location/header hints; confirm a practical override and no unintended regional overwrite.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-CONTENT-016-correct",
+        "incorrect": "PWIG-CONTENT-016-incorrect",
+        "valid-exception": "PWIG-CONTENT-016-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-I18N-003",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Make language switching understandable and state-aware",
+      "requirement": "Provide understandable language-switch choices and navigate to the equivalent content when available; preserve safe task state and avoid silently changing currency, calendar or user data with language.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Multilingual routes and language controls."
+      ],
+      "exceptions": [
+        "Equivalent content may not exist; explain the fallback or availability.",
+        "A service can intentionally couple regional offerings to a disclosed market switch; language and market are still distinct.",
+        "No flag, dropdown or particular control is mandatory; flags alone can ambiguously imply country equals language."
+      ],
+      "sources": [
+        {
+          "key": "SWITCH",
+          "section": "Language labels and selection behavior",
+          "relationship": "informative"
+        },
+        {
+          "key": "NEGOTIATION",
+          "section": "Explicit overrides",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "language",
+        "currency",
+        "calendar"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Switch languages mid-task and on deep links; check equivalent routes, actual text language/direction, safe state and independent money/calendar choices.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-I18N-003-correct",
+        "incorrect": "PWIG-I18N-003-incorrect",
+        "valid-exception": "PWIG-I18N-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-I18N-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Keep formatting context deterministic",
+      "requirement": "Pass the intended locale and relevant formatting options consistently across rendering layers; avoid accidental server/client defaults and handle unsupported choices explicitly.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Localized rendering, hydration and shared data presentation."
+      ],
+      "exceptions": [
+        "Different views may deliberately use different disclosed contexts.",
+        "Locale data/runtime versions can change punctuation or patterns; record those versions when exact output matters.",
+        "Equivalent non-JavaScript libraries are valid."
+      ],
+      "sources": [
+        {
+          "key": "ECMA402",
+          "section": "Implementation dependencies; NumberFormat and DateTimeFormat options",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [
+        "VWG-AGENTS-L144",
+        "VWG-COMMAND-L134",
+        "VWG-COMMAND-L135"
+      ],
+      "profile_keys": [
+        "language",
+        "numbering_system",
+        "calendar",
+        "timezone",
+        "hour_cycle"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare render layers under different environment defaults using identical explicit options; record runtime/locale-data versions where exact output matters.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-I18N-001-correct",
+        "incorrect": "PWIG-I18N-001-incorrect",
+        "valid-exception": "PWIG-I18N-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-I18N-005",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Design for fallback and translation expansion",
+      "requirement": "Use an explicit missing-translation fallback, preserve complete messages and review expansion, direction and font coverage in supported languages without silently presenting raw keys as finished UI.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Multilingual message catalogs and translated layouts."
+      ],
+      "exceptions": [
+        "An internal developer/debug view may intentionally show keys.",
+        "A clearly identified untranslated original can be a valid fallback; do not imply a translation exists."
+      ],
+      "sources": [
+        {
+          "key": "MESSAGES",
+          "section": "Complete messages and localization context",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Content resilience",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "language",
+        "direction"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Remove one translation and use a longer alternate message; verify intentional fallback, language/direction, whole-message grammar and readable font/layout.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-I18N-005-correct",
+        "incorrect": "PWIG-I18N-005-incorrect",
+        "valid-exception": "PWIG-I18N-005-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-NUM-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Configure display digits by audience and task",
+      "requirement": "Select a display numbering system explicitly where the task needs it; Persian, Latin or another supported set can be valid. Keep technical identifiers and originals independent of this presentation choice.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "preference",
+      "basis": "editorial",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "A selected display-digit profile for quantities."
+      ],
+      "exceptions": [
+        "Technical tokens, code, identifiers and verbatim documents may keep their original digits.",
+        "An unresolved choice requires review, not an automatic Persian-digit mandate."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-NUM",
+          "section": "Numbering systems and number symbols",
+          "relationship": "informative"
+        },
+        {
+          "key": "ECMA402",
+          "section": "NumberFormat numberingSystem option",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "numbering_system"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare quantity display with the selected numbering-system profile; confirm technical identifiers and verbatim documents retain their explicit exceptions.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-NUM-001-correct",
+        "incorrect": "PWIG-NUM-001-incorrect",
+        "valid-exception": "PWIG-NUM-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-NUM-003",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Parse numbers with a complete acceptance grammar",
+      "requirement": "Specify accepted digit sets, signs, separators, grouping, fractions and bounds; validate the whole submitted value and handle ambiguity explicitly rather than treating formatting or parseFloat as a locale parser.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Human-entered localized quantities."
+      ],
+      "exceptions": [
+        "A documented technical ASCII grammar can intentionally reject localized syntax with a useful message.",
+        "A formatter provides locale parts, not a general reverse parser; acceptance policy and arithmetic precision are separate."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-NUM",
+          "section": "Parsing numbers and number symbols",
+          "relationship": "informative"
+        },
+        {
+          "key": "ECMA402",
+          "section": "NumberFormat and formatToParts; formatting API scope",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "numbering_system"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Exercise the complete grammar with accepted digits, separators, signs, grouping, fractions, bounds and trailing junk; reject ambiguity and preserve the original.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-NUM-003-correct",
+        "incorrect": "PWIG-NUM-003-incorrect",
+        "valid-exception": "PWIG-NUM-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-NUM-004",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Keep numeric presentation distinct from identity and precision",
+      "requirement": "Choose grouping, signs, precision and numeric alignment for the meaning of the value; preserve significant zeroes in identifiers and avoid inferring numeric identity or exactness from visual formatting.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Numeric tables, measurements, percentages and identifiers."
+      ],
+      "exceptions": [
+        "Preserve upstream numeric-comparison typography; verify coverage of the selected Persian digit glyphs.",
+        "Keep identifiers as exact strings; intentional approximate values can be labelled without changing canonical data."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-NUM",
+          "section": "Number formats and rounding",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Numeric presentation preferences",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare identifiers, quantities and approximate measurements; check leading zeroes, precision, signs, grouping and whether rounding is clear where material.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-NUM-004-correct",
+        "incorrect": "PWIG-NUM-004-incorrect",
+        "valid-exception": "PWIG-NUM-004-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-MONEY-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Bind amount, currency and displayed unit explicitly",
+      "requirement": "Define amount representation, currency, scale, rounding and displayed monetary unit; distinguish rial and toman labels explicitly and never rename or rescale an amount without a verified product contract.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Prices, balances and financial amounts."
+      ],
+      "exceptions": [
+        "Persian interfaces may use currencies other than Iranian money.",
+        "This rule establishes no legal regional currency requirement, conversion factor or current monetary reform claim.",
+        "A custom business unit needs an explicit contract outside an ISO currency label; use reviewed decimal/integer arithmetic where precision matters."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-NUM",
+          "section": "Currency formats, currency identifiers and precision",
+          "relationship": "informative"
+        },
+        {
+          "key": "ECMA402",
+          "section": "NumberFormat currency option formats; does not convert amount units",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "currency"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Trace one amount from storage through input, display and payment; compare currency, display unit, scale and rounding without assuming a rial/toman conversion.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-MONEY-001-correct",
+        "incorrect": "PWIG-MONEY-001-incorrect",
+        "valid-exception": "PWIG-MONEY-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-MONEY-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Disclose the unit at the decision point",
+      "requirement": "Make the relevant currency and unit unambiguous where users compare, enter or confirm an amount; keep totals, fees and payment confirmation consistent with the authoritative amount contract.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Money display, entry and confirmation."
+      ],
+      "exceptions": [
+        "A clearly associated table header or field label can disclose the unit without repeating it on every cell.",
+        "Contractual/regional disclosures beyond this usability recommendation require current primary evidence; none are invented here."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-NUM",
+          "section": "Currency symbols and ISO code disambiguation",
+          "relationship": "informative"
+        },
+        {
+          "key": "VERCEL",
+          "section": "Content: clarity at decision points",
+          "relationship": "inference"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "currency"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Review comparison, entry and confirmation views; verify that currency/unit disclosure is unambiguous through labels or headers and matches the actual charge.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-MONEY-002-correct",
+        "incorrect": "PWIG-MONEY-002-incorrect",
+        "valid-exception": "PWIG-MONEY-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-DATE-001",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Select the calendar independently of language",
+      "requirement": "Use the explicitly selected calendar for relevant date presentation and identify it where ambiguous; Persian and Gregorian views are both valid when chosen for the audience and task.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "preference",
+      "basis": "editorial",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "A selected calendar profile for date display."
+      ],
+      "exceptions": [
+        "Technical interchange or original documents may require Gregorian/ISO values independently of UI language.",
+        "Do not treat every Persian-speaking audience as using one regional calendar.",
+        "Support and calendar algorithm range must be checked in the actual runtime."
+      ],
+      "sources": [
+        {
+          "key": "CLDR-DATE",
+          "section": "Calendar elements and calendar preference data",
+          "relationship": "informative"
+        },
+        {
+          "key": "ECMA402",
+          "section": "DateTimeFormat calendar option and resolvedOptions",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "calendar"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Compare date displays with the selected calendar; inspect resolved runtime support and intentional Gregorian/ISO or original-document exceptions.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-DATE-001-correct",
+        "incorrect": "PWIG-DATE-001-incorrect",
+        "valid-exception": "PWIG-DATE-001-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-DATE-002",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Separate instants, civil dates and timezones",
+      "requirement": "Model date-only values, local appointments and global instants according to their domain; choose and disclose the relevant timezone and handle ambiguous/nonexistent local times with maintained timezone data.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Date/time storage, rendering and scheduling."
+      ],
+      "exceptions": [
+        "A birth date or holiday can be a civil date without any timezone.",
+        "A fixed offset is valid when the domain intentionally specifies an offset; it is not a permanent replacement for a location’s timezone rules.",
+        "Future political changes can require revalidation; do not infer Asia/Tehran from Persian."
+      ],
+      "sources": [
+        {
+          "key": "TZDB",
+          "section": "Time Zone Database scope and updates",
+          "relationship": "informative"
+        },
+        {
+          "key": "CLDR-DATE",
+          "section": "Time zone names and date/time formatting",
+          "relationship": "informative"
+        },
+        {
+          "key": "ECMA402",
+          "section": "DateTimeFormat timeZone option",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "timezone",
+        "calendar",
+        "hour_cycle"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Test date-only values, instants and local appointments across zones and DST gaps/overlaps; confirm explicit domain/ambiguity policy and maintained timezone data.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-DATE-002-correct",
+        "incorrect": "PWIG-DATE-002-incorrect",
+        "valid-exception": "PWIG-DATE-002-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-DATE-003",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Validate calendar entry and conversion explicitly",
+      "requirement": "Parse dates under a declared calendar, supported range and validation policy; use a reviewed conversion implementation and test leap days, year boundaries and round trips rather than subtracting a constant year offset.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Persian/Gregorian entry and calendar conversion."
+      ],
+      "exceptions": [
+        "Display formatting is not a parser or proof of round-trip conversion.",
+        "A native date input has a defined machine value; localized UI does not make that value a Persian-calendar string.",
+        "No homegrown calendar arithmetic or historically exhaustive conversion is supplied."
+      ],
+      "sources": [
+        {
+          "key": "INPUT",
+          "section": "Date state; value syntax and localized UI distinction",
+          "relationship": "informative"
+        },
+        {
+          "key": "CLDR-DATE",
+          "section": "Calendar data and date parsing context",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "calendar"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Test supported-range calendar round trips, leap days, invalid dates and year/month boundaries; distinguish native date machine values from localized UI.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-DATE-003-correct",
+        "incorrect": "PWIG-DATE-003-incorrect",
+        "valid-exception": "PWIG-DATE-003-valid-exception"
+      }
+    },
+    {
+      "id": "PWIG-DATE-004",
+      "status": "implemented",
+      "since": "0.2.0-dev.3e",
+      "topic": "localization",
+      "title": "Review calendar widgets as full interactions",
+      "requirement": "For calendar entry widgets, state the calendar/format and verify keyboard navigation, focus, localized labels, disabled dates and alternate entry; direction adaptation must preserve date meaning and operability.",
+      "rationale": "Apply the scoped outcome while preserving equivalent implementations, original data and product intent.",
+      "level": "recommendation",
+      "basis": "guidance",
+      "standard": null,
+      "applicability": [
+        "Persian-first or multilingual interfaces where Persian language, script, RTL or locale compatibility is relevant; unchanged upstream requirements continue to apply.",
+        "Native or custom date pickers in multilingual interfaces."
+      ],
+      "exceptions": [
+        "A native control or ordinary text entry can be valid when it meets the task.",
+        "APG examples are informative and require target testing, not mandatory component code.",
+        "Week start, weekend and arrow behavior need explicit locale/widget context; do not derive every setting from RTL."
+      ],
+      "sources": [
+        {
+          "key": "DATEPICKER",
+          "section": "Keyboard support and testing caveats",
+          "relationship": "informative"
+        },
+        {
+          "key": "CLDR-DATE",
+          "section": "Week data and calendar fields",
+          "relationship": "informative"
+        }
+      ],
+      "derived_from": [],
+      "upstream": [],
+      "profile_keys": [
+        "calendar",
+        "direction",
+        "language"
+      ],
+      "verification": {
+        "method": "manual",
+        "steps": [
+          "Navigate the picker by keyboard, select/clear/cancel dates and try alternate entry; review focus, localized calendar labels, disabled dates and direction behavior.",
+          "Evaluate stated applicability and valid exceptions; record actual evidence or mark the behavior not-tested."
+        ],
+        "limitations": [
+          "Examples express review expectations, not executed browser or agent evaluations.",
+          "Source tokens alone do not establish the contextual outcome."
+        ]
+      },
+      "impact": "A mismatch can mislead users or impair understanding and task completion.",
+      "examples": {
+        "correct": "PWIG-DATE-004-correct",
+        "incorrect": "PWIG-DATE-004-incorrect",
+        "valid-exception": "PWIG-DATE-004-valid-exception"
+      }
+    }
+  ],
+  "deferred": []
+}

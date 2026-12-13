@@ -1,0 +1,23 @@
+{
+  "status": "not-run",
+  "cohort_id": null,
+  "task_id": null,
+  "condition": null,
+  "replicate": null,
+  "model_and_harness": null,
+  "starter_sha256": null,
+  "prompt_sha256": null,
+  "skill_manifest_sha256": null,
+  "source_commit_or_manifest": null,
+  "tool_and_environment_versions": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "elapsed_seconds": null,
+  "functional_checks": null,
+  "accessibility_checks": null,
+  "persian_editorial_review": null,
+  "visual_design_review": null,
+  "data_integrity_checks": null,
+  "artifact_locations": null,
+  "limitations": null
+}

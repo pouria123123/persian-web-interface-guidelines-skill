@@ -1,0 +1,28 @@
+{
+  "status": "planned-not-run",
+  "conditions": [
+    "no-design-skill",
+    "original-vercel-skill",
+    "persian-web-interface-guidelines"
+  ],
+  "replicates_per_task_condition": 5,
+  "tasks": [
+    {
+      "id": "account",
+      "prompt_file": "evaluations/tasks/account.md",
+      "sha256": "fc3c7efc5ad4d0ad9c27aaa0a68513fde264b2b045d38fe13330e87671afb94f"
+    },
+    {
+      "id": "booking",
+      "prompt_file": "evaluations/tasks/booking.md",
+      "sha256": "23f72f1f1b60b3e5028b57c7578576fe2da3e076e451bb58a3fad6f4a80b1138"
+    },
+    {
+      "id": "catalog",
+      "prompt_file": "evaluations/tasks/catalog.md",
+      "sha256": "7df27dfbf9e28efbe2b5517b170381dedc492afec4bf76329fab9298a25e8050"
+    }
+  ],
+  "starter_status": "not-created",
+  "results": []
+}

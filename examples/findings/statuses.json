@@ -1,0 +1,114 @@
+[
+  {
+    "rule_id": "PWIG-LANG-001",
+    "catalog_version": "0.3.0-dev",
+    "status": "fail",
+    "level": "mandatory",
+    "basis": "standard",
+    "severity": "medium",
+    "confidence": "high",
+    "scope": "Illustrative source review of a Persian account page; not an actual audit.",
+    "summary": "The Persian document is declared English.",
+    "evidence": {
+      "method": "source",
+      "description": "Synthetic example: inspect effective lang and the surrounding document context.",
+      "location": {
+        "file": "example/account.html",
+        "line": 1
+      }
+    },
+    "recommendation": "Confirm the effective document language against the actual prose and host context.",
+    "assumptions": [
+      "No production website was audited."
+    ]
+  },
+  {
+    "rule_id": "PWIG-LANG-001",
+    "catalog_version": "0.3.0-dev",
+    "status": "pass",
+    "level": "mandatory",
+    "basis": "standard",
+    "severity": "none",
+    "confidence": "high",
+    "scope": "Illustrative source review of a Persian account page; not an actual audit.",
+    "summary": "The reviewed document language matches Persian prose.",
+    "evidence": {
+      "method": "source",
+      "description": "Synthetic example: inspect effective lang and the surrounding document context.",
+      "location": {
+        "file": "example/account.html",
+        "line": 1
+      }
+    },
+    "recommendation": "Confirm the effective document language against the actual prose and host context.",
+    "assumptions": [
+      "No production website was audited."
+    ]
+  },
+  {
+    "rule_id": "PWIG-LANG-001",
+    "catalog_version": "0.3.0-dev",
+    "status": "not-applicable",
+    "level": "mandatory",
+    "basis": "standard",
+    "severity": "none",
+    "confidence": "high",
+    "scope": "Illustrative source review of a Persian account page; not an actual audit.",
+    "summary": "No page-level document is included in this fragment-only scope.",
+    "evidence": {
+      "method": "source",
+      "description": "Synthetic example: inspect effective lang and the surrounding document context.",
+      "location": {
+        "file": "example/account.html",
+        "line": 1
+      }
+    },
+    "recommendation": "Confirm the effective document language against the actual prose and host context.",
+    "assumptions": [
+      "No production website was audited."
+    ]
+  },
+  {
+    "rule_id": "PWIG-LANG-001",
+    "catalog_version": "0.3.0-dev",
+    "status": "not-tested",
+    "level": "mandatory",
+    "basis": "standard",
+    "severity": "none",
+    "confidence": "unknown",
+    "scope": "Illustrative source review of a Persian account page; not an actual audit.",
+    "summary": "The host document was not supplied.",
+    "evidence": {
+      "method": "none",
+      "description": "No host document is available.",
+      "location": null
+    },
+    "recommendation": "Confirm the effective document language against the actual prose and host context.",
+    "assumptions": [
+      "No production website was audited."
+    ]
+  },
+  {
+    "rule_id": "PWIG-LANG-001",
+    "catalog_version": "0.3.0-dev",
+    "status": "needs-review",
+    "level": "mandatory",
+    "basis": "standard",
+    "severity": "info",
+    "confidence": "low",
+    "scope": "Illustrative source review of a Persian account page; not an actual audit.",
+    "summary": "The predominant document language needs human confirmation.",
+    "evidence": {
+      "method": "source",
+      "description": "Synthetic example: inspect effective lang and the surrounding document context.",
+      "location": {
+        "file": "example/account.html",
+        "line": 1
+      }
+    },
+    "recommendation": "Confirm the effective document language against the actual prose and host context.",
+    "assumptions": [
+      "No production website was audited."
+    ]
+  }
+]

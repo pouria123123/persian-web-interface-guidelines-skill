@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "persian-editorial-example",
+  "accessibility_target": "WCAG-2.2-AA",
+  "language": {
+    "value": "fa",
+    "source": "explicit"
+  },
+  "region": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "direction": {
+    "value": "rtl",
+    "source": "explicit"
+  },
+  "numbering_system": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "calendar": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "currency": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "timezone": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "hour_cycle": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "editorial": {
+    "value": {
+      "register": "Natural neutral Persian; reviewed for the intended audience.",
+      "quotation_style": "«…», nested ‹…› for authored prose only.",
+      "ellipsis": "Use … for chosen pending copy; no universal suffix rule.",
+      "half_space_policy": "Project editorial choices; preserve user and literal text."
+    },
+    "source": "explicit"
+  },
+  "notes": [
+    "Illustrative editorial choices, not a normative Persian orthography standard."
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "version": "0.3.0-dev",
+  "upstream_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+  "baseline": "All original guidelines in the three hash-verified MIT source files are active. The PWIG catalog never gates upstream coverage.",
+  "documents": [
+    {
+      "source_document": "README.md",
+      "vendored_path": "upstream/vercel/readme.md",
+      "package_path": "references/upstream-readme.md",
+      "sha256": "eda7dfa9998215267c7f920475d1773ea4129cb08ed088276ca598dd45d20aa5"
+    },
+    {
+      "source_document": "command.md",
+      "vendored_path": "upstream/vercel/command.md",
+      "package_path": "references/command.md",
+      "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234"
+    },
+    {
+      "source_document": "AGENTS.md",
+      "vendored_path": "upstream/vercel/agent-guidelines.md",
+      "package_path": "references/upstream-agent-guidelines.md",
+      "sha256": "35411b4a2dcfa651fd33706a92cc860947364b521643107fbf3116abe3826d44"
+    }
+  ],
+  "overrides": [
+    {
+      "id": "fa-capitalization",
+      "title": "English Title Case",
+      "source_ids": [
+        "VWG-README-L152",
+        "VWG-COMMAND-L145"
+      ],
+      "rule_ids": [
+        "PWIG-COPY-002"
+      ],
+      "scope": "Only the identified Persian-language portion; English and other unaffected content retain the original guidance.",
+      "part": "English capitalization for headings and buttons.",
+      "replacement": "Use natural Persian headings and action labels. Persian has no uppercase/lowercase Title Case transform; preserve official Latin brand/token capitalization. Keep the original English convention for English content.",
+      "reason": "English case conventions cannot be applied to Persian script; this is a language override, not a new heading design system.",
+      "languages": [
+        "fa"
+      ]
+    },
+    {
+      "id": "fa-conjunction",
+      "title": "English ampersand convention",
+      "source_ids": [
+        "VWG-README-L154",
+        "VWG-COMMAND-L150"
+      ],
+      "rule_ids": [
+        "PWIG-COPY-004"
+      ],
+      "scope": "Only the identified Persian-language portion; English and other unaffected content retain the original guidance.",
+      "part": "English & in place of and in authored Persian prose.",
+      "replacement": "Use the natural Persian conjunction و in Persian prose, subject to the selected editorial style. Keep & in exact brands, code and deliberate graphic treatments.",
+      "reason": "Mechanical substitution of an English conjunction convention produces unnatural Persian text; literal identity is preserved.",
+      "languages": [
+        "fa"
+      ]
+    },
+    {
+      "id": "fa-voice",
+      "title": "English voice and pronoun prescriptions",
+      "source_ids": [
+        "VWG-README-L150",
+        "VWG-README-L155",
+        "VWG-README-L158",
+        "VWG-COMMAND-L144",
+        "VWG-COMMAND-L149"
+      ],
+      "rule_ids": [
+        "PWIG-COPYX-001"
+      ],
+      "scope": "Only the identified Persian-language portion; English and other unaffected content retain the original guidance.",
+      "part": "Mechanical translation of English active-voice/second-person examples and fixed pronoun form.",
+      "replacement": "Keep clear, action-oriented intent, using natural Persian grammar and the product’s Persian register; do not force an explicit pronoun or translate English sentence structure word for word.",
+      "reason": "Persian verb forms and register can communicate the intended action without the English pronoun/sentence template; clarity and action meaning are preserved.",
+      "languages": [
+        "fa"
+      ]
+    },
+    {
+      "id": "fa-quotes",
+      "title": "Quotation delimiters",
+      "source_ids": [
+        "VWG-README-L069",
+        "VWG-COMMAND-L065",
+        "VWG-AGENTS-L097"
+      ],
+      "rule_ids": [
+        "PWIG-CONTENT-006"
+      ],
+      "scope": "Only the identified Persian-language portion; English and other unaffected content retain the original guidance.",
+      "part": "English curly-quote delimiters in authored Persian prose; any combined widow/orphan advice stays unchanged.",
+      "replacement": "Use the selected Persian quotation style; CLDR fa supplies « » and nested ‹ › as descriptive defaults. Keep source quotations, technical literals and English delimiters in their original contexts.",
+      "reason": "Quotation conventions are language-dependent; CLDR is descriptive locale evidence, not a mandatory national orthography standard.",
+      "languages": [
+        "fa"
+      ]
+    },
+    {
+      "id": "fa-placeholders",
+      "title": "English uppercase placeholder prose",
+      "source_ids": [
+        "VWG-README-L159"
+      ],
+      "rule_ids": [
+        "PWIG-COPYX-001",
+        "PWIG-TEXT-003"
+      ],
+      "scope": "Only the identified Persian-language portion; English and other unaffected content retain the original guidance.",
+      "part": "English uppercase explanatory placeholders used as ordinary Persian UI prose.",
+      "replacement": "Localize explanatory placeholder prose naturally while retaining representative values and consistency. Keep actual API tokens, code syntax and exact technical identifiers unchanged.",
+      "reason": "Persian has no uppercase placeholder transform; translating real technical tokens would corrupt their identity.",
+      "languages": [
+        "fa"
+      ]
+    }
+  ],
+  "contracts": [
+    {
+      "rule_id": "PWIG-LANG-001",
+      "disposition": "compatibility",
+      "reason": "Language metadata is necessary to identify Persian and mixed-language regions; this supplements upstream accessibility without replacing it."
+    },
+    {
+      "rule_id": "PWIG-LANG-002",
+      "disposition": "compatibility",
+      "reason": "Language metadata is necessary to identify Persian and mixed-language regions; this supplements upstream accessibility without replacing it."
+    },
+    {
+      "rule_id": "PWIG-BIDI-001",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-002",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-006",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-TEXT-002",
+      "disposition": "compatibility",
+      "reason": "Persian joining controls and original multilingual text require explicit preservation and normalization boundaries."
+    },
+    {
+      "rule_id": "PWIG-TEXT-003",
+      "disposition": "compatibility",
+      "reason": "Persian joining controls and original multilingual text require explicit preservation and normalization boundaries."
+    },
+    {
+      "rule_id": "PWIG-COPYX-001",
+      "disposition": "compatibility",
+      "reason": "Persian grammar, script and authored microcopy require language-specific handling rather than mechanical English conventions."
+    },
+    {
+      "rule_id": "PWIG-COPY-002",
+      "disposition": "compatibility",
+      "reason": "Persian grammar, script and authored microcopy require language-specific handling rather than mechanical English conventions."
+    },
+    {
+      "rule_id": "PWIG-COPY-004",
+      "disposition": "compatibility",
+      "reason": "Persian grammar, script and authored microcopy require language-specific handling rather than mechanical English conventions."
+    },
+    {
+      "rule_id": "PWIG-CONTENT-006",
+      "disposition": "compatibility",
+      "reason": "Persian grammar, script and authored microcopy require language-specific handling rather than mechanical English conventions."
+    },
+    {
+      "rule_id": "PWIG-I18N-004",
+      "disposition": "compatibility",
+      "reason": "Persian grammar, script and authored microcopy require language-specific handling rather than mechanical English conventions."
+    },
+    {
+      "rule_id": "PWIG-BIDI-003",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-004",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-005",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-007",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-008",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-BIDI-009",
+      "disposition": "compatibility",
+      "reason": "Persian compatibility requires direction, isolation, logical flow and meaningful navigation/focus through RTL and mixed-script content."
+    },
+    {
+      "rule_id": "PWIG-TEXT-001",
+      "disposition": "compatibility",
+      "reason": "Persian glyph coverage, Arabic-script shaping, joins and marks need testing beyond Latin-oriented examples; no new font or type scale is imposed."
+    },
+    {
+      "rule_id": "PWIG-TYPE-001",
+      "disposition": "compatibility",
+      "reason": "Persian glyph coverage, Arabic-script shaping, joins and marks need testing beyond Latin-oriented examples; no new font or type scale is imposed."
+    },
+    {
+      "rule_id": "PWIG-TYPE-002",
+      "disposition": "compatibility",
+      "reason": "Persian glyph coverage, Arabic-script shaping, joins and marks need testing beyond Latin-oriented examples; no new font or type scale is imposed."
+    },
+    {
+      "rule_id": "PWIG-TYPE-003",
+      "disposition": "compatibility",
+      "reason": "Persian glyph coverage, Arabic-script shaping, joins and marks need testing beyond Latin-oriented examples; no new font or type scale is imposed."
+    },
+    {
+      "rule_id": "PWIG-TEXT-004",
+      "disposition": "compatibility",
+      "reason": "Persian glyph coverage, Arabic-script shaping, joins and marks need testing beyond Latin-oriented examples; no new font or type scale is imposed."
+    },
+    {
+      "rule_id": "PWIG-PERF-013",
+      "disposition": "compatibility",
+      "reason": "Persian glyph coverage, Arabic-script shaping, joins and marks need testing beyond Latin-oriented examples; no new font or type scale is imposed."
+    },
+    {
+      "rule_id": "PWIG-NUM-002",
+      "disposition": "compatibility",
+      "reason": "Persian digit sets, composition, names/contact data and string-valued identifiers require compatible entry without erasing original input."
+    },
+    {
+      "rule_id": "PWIG-FORMX-001",
+      "disposition": "compatibility",
+      "reason": "Persian digit sets, composition, names/contact data and string-valued identifiers require compatible entry without erasing original input."
+    },
+    {
+      "rule_id": "PWIG-FORMX-002",
+      "disposition": "compatibility",
+      "reason": "Persian digit sets, composition, names/contact data and string-valued identifiers require compatible entry without erasing original input."
+    },
+    {
+      "rule_id": "PWIG-FORMX-003",
+      "disposition": "compatibility",
+      "reason": "Persian digit sets, composition, names/contact data and string-valued identifiers require compatible entry without erasing original input."
+    },
+    {
+      "rule_id": "PWIG-TEXT-005",
+      "disposition": "compatibility",
+      "reason": "Persian digit sets, composition, names/contact data and string-valued identifiers require compatible entry without erasing original input."
+    },
+    {
+      "rule_id": "PWIG-I18N-002",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-CONTENT-016",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-I18N-003",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-I18N-001",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-I18N-005",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-NUM-001",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-NUM-003",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-NUM-004",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-MONEY-001",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-MONEY-002",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-DATE-001",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-DATE-002",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-DATE-003",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    },
+    {
+      "rule_id": "PWIG-DATE-004",
+      "disposition": "compatibility",
+      "reason": "Persian language does not fix a country, numbering system, calendar, currency or timezone; explicit values prevent wrong regional interpretation."
+    }
+  ],
+  "license_sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2"
+}

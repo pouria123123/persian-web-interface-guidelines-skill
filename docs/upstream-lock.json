@@ -1,0 +1,60 @@
+{
+  "reviewed_on": "2026-12-12",
+  "artifacts": [
+    {
+      "repository": "vercel-labs/web-interface-guidelines",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "path": "README.md",
+      "sha256": "eda7dfa9998215267c7f920475d1773ea4129cb08ed088276ca598dd45d20aa5",
+      "license": "MIT",
+      "local_snapshot": "upstream/vercel/readme.md"
+    },
+    {
+      "repository": "vercel-labs/web-interface-guidelines",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "path": "command.md",
+      "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+      "license": "MIT",
+      "local_snapshot": "upstream/vercel/command.md"
+    },
+    {
+      "repository": "vercel-labs/web-interface-guidelines",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "path": "AGENTS.md",
+      "sha256": "35411b4a2dcfa651fd33706a92cc860947364b521643107fbf3116abe3826d44",
+      "license": "MIT",
+      "local_snapshot": "upstream/vercel/agent-guidelines.md"
+    },
+    {
+      "repository": "vercel-labs/web-interface-guidelines",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "path": "LICENSE",
+      "sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+      "license": "MIT",
+      "local_snapshot": "LICENSES/vercel-web-interface-guidelines-MIT.txt"
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/web-design-guidelines/SKILL.md",
+      "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+      "license": "not-established-for-entrypoint",
+      "local_snapshot": null
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/web-design-guidelines/references/command.md",
+      "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+      "license": "MIT via identical web-interface-guidelines source",
+      "local_snapshot": null
+    }
+  ],
+  "snapshot_policy": "Pinned MIT command, README, AGENTS guideline source and complete license are vendored and bundled byte-for-byte; the historical entrypoint wrapper is not copied. Runtime is offline.",
+  "license_tree_check": {
+    "repository": "vercel-labs/agent-skills",
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "recursive_tree_complete": true,
+    "license_named_paths": []
+  }
+}

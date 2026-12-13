@@ -1,0 +1,361 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PWIG rule contract",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PWIG-[A-Z0-9]+-[0-9]{3}$"
+    },
+    "status": {
+      "const": "implemented"
+    },
+    "since": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+    },
+    "topic": {
+      "enum": [
+        "universal",
+        "rtl-bidi",
+        "persian-text",
+        "ux-writing",
+        "typography",
+        "forms-input",
+        "localization"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "level": {
+      "enum": [
+        "mandatory",
+        "recommendation",
+        "preference"
+      ]
+    },
+    "basis": {
+      "enum": [
+        "standard",
+        "project-policy",
+        "guidance",
+        "editorial"
+      ]
+    },
+    "standard": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "const": "WCAG"
+            },
+            "version": {
+              "const": "2.2"
+            },
+            "criterion": {
+              "type": "string",
+              "pattern": "^\\d+\\.\\d+\\.\\d+$"
+            },
+            "conformance_level": {
+              "enum": [
+                "A",
+                "AA",
+                "AAA"
+              ]
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          },
+          "required": [
+            "name",
+            "version",
+            "criterion",
+            "conformance_level",
+            "url"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "applicability": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "section": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relationship": {
+            "enum": [
+              "normative",
+              "informative",
+              "inference"
+            ]
+          }
+        },
+        "required": [
+          "key",
+          "section",
+          "relationship"
+        ]
+      },
+      "minItems": 1
+    },
+    "derived_from": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^PWIG-[A-Z0-9]+-[0-9]{3}$"
+      },
+      "uniqueItems": true
+    },
+    "upstream": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "profile_keys": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "enum": [
+            "source-assisted",
+            "manual",
+            "runtime"
+          ]
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "method",
+        "steps",
+        "limitations"
+      ]
+    },
+    "impact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "examples": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "correct": {
+          "type": "string",
+          "minLength": 1
+        },
+        "incorrect": {
+          "type": "string",
+          "minLength": 1
+        },
+        "valid-exception": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "correct",
+        "incorrect",
+        "valid-exception"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "status",
+    "since",
+    "topic",
+    "title",
+    "requirement",
+    "rationale",
+    "level",
+    "basis",
+    "standard",
+    "applicability",
+    "exceptions",
+    "sources",
+    "derived_from",
+    "upstream",
+    "profile_keys",
+    "verification",
+    "impact",
+    "examples"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "basis": {
+            "const": "standard"
+          }
+        },
+        "required": [
+          "basis"
+        ]
+      },
+      "then": {
+        "properties": {
+          "standard": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "const": "WCAG"
+              },
+              "version": {
+                "const": "2.2"
+              },
+              "criterion": {
+                "type": "string",
+                "pattern": "^\\d+\\.\\d+\\.\\d+$"
+              },
+              "conformance_level": {
+                "enum": [
+                  "A",
+                  "AA",
+                  "AAA"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              }
+            },
+            "required": [
+              "name",
+              "version",
+              "criterion",
+              "conformance_level",
+              "url"
+            ]
+          },
+          "level": {
+            "const": "mandatory"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "standard": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "level": {
+            "const": "mandatory"
+          }
+        },
+        "required": [
+          "level"
+        ]
+      },
+      "then": {
+        "properties": {
+          "basis": {
+            "enum": [
+              "standard",
+              "project-policy"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "level": {
+            "const": "preference"
+          }
+        },
+        "required": [
+          "level"
+        ]
+      },
+      "then": {
+        "properties": {
+          "basis": {
+            "enum": [
+              "editorial",
+              "project-policy"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

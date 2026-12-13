@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PWIG review fixture",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rule_id": {
+      "type": "string",
+      "pattern": "^PWIG-[A-Z0-9]+-[0-9]{3}$"
+    },
+    "kind": {
+      "enum": [
+        "correct",
+        "incorrect",
+        "valid-exception"
+      ]
+    },
+    "language": {
+      "enum": [
+        "html",
+        "css",
+        "javascript"
+      ]
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_status": {
+      "enum": [
+        "pass",
+        "fail",
+        "not-applicable",
+        "needs-review"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification": {
+      "const": "manual-review"
+    }
+  },
+  "required": [
+    "id",
+    "rule_id",
+    "kind",
+    "language",
+    "code",
+    "context",
+    "expected_status",
+    "reason",
+    "verification"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "id": "persian-unspecified-region",
+  "accessibility_target": "WCAG-2.2-AA",
+  "language": {
+    "value": "fa",
+    "source": "explicit"
+  },
+  "region": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "direction": {
+    "value": "rtl",
+    "source": "explicit"
+  },
+  "numbering_system": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "calendar": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "currency": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "timezone": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "hour_cycle": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "editorial": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "notes": [
+    "Illustrative starting profile, not automatic defaults for every Persian user.",
+    "Unresolved formatting and regional choices require a product/user contract."
+  ]
+}

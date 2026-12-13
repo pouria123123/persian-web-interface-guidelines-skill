@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "persian-independent-choices",
+  "accessibility_target": "WCAG-2.2-AA",
+  "language": {
+    "value": "fa",
+    "source": "explicit"
+  },
+  "region": {
+    "value": "DE",
+    "source": "explicit"
+  },
+  "direction": {
+    "value": "rtl",
+    "source": "explicit"
+  },
+  "numbering_system": {
+    "value": "latn",
+    "source": "explicit"
+  },
+  "calendar": {
+    "value": "gregory",
+    "source": "explicit"
+  },
+  "currency": {
+    "value": {
+      "code": "EUR",
+      "display_unit": "EUR major units",
+      "scale": 0,
+      "fraction_digits": 2,
+      "rounding": "Product-selected: reject excess precision at entry; no display conversion"
+    },
+    "source": "explicit"
+  },
+  "timezone": {
+    "value": "Europe/Berlin",
+    "source": "explicit"
+  },
+  "hour_cycle": {
+    "value": "h23",
+    "source": "explicit"
+  },
+  "editorial": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "notes": [
+    "Illustrative user-selected combination, not defaults for Persian speakers or a recommendation about Germany.",
+    "Language, region, numbering system, calendar, currency and timezone are independent."
+  ]
+}

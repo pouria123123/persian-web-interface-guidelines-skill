@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "persian-latin-technical-context",
+  "accessibility_target": "WCAG-2.2-AA",
+  "language": {
+    "value": "fa",
+    "source": "explicit"
+  },
+  "region": {
+    "value": "AF",
+    "source": "explicit"
+  },
+  "direction": {
+    "value": "ltr",
+    "source": "explicit"
+  },
+  "numbering_system": {
+    "value": "latn",
+    "source": "explicit"
+  },
+  "calendar": {
+    "value": "gregory",
+    "source": "explicit"
+  },
+  "currency": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "timezone": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "hour_cycle": {
+    "value": null,
+    "source": "unresolved"
+  },
+  "editorial": {
+    "value": {
+      "register": "Use the product’s established Persian register; preserve technical tokens."
+    },
+    "source": "explicit"
+  },
+  "notes": [
+    "A synthetic configuration proving independent choices; not a recommendation for Afghanistan or any audience."
+  ]
+}
